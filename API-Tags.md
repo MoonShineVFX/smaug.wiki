@@ -1,5 +1,3 @@
-# 
-
 This API provides a list of tags.
 
 ## Get Tags
