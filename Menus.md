@@ -1,6 +1,6 @@
 此 API 用於獲取網站菜單的資訊。返回一個 JSON 格式的陣列，其中包含菜單項目的 ID 和名稱。
 
-## 取得 menu
+## Get menu
 
 ```
 GET http://localhost:3000/api/menus
@@ -21,6 +21,33 @@ name | string | 該菜單的名稱。
 
 Example:
 ```
-[    {        "id": "clef2h6x00007d2vgi3yknf0l",        "name": "Home"    },    {        "id": "clef2h6x50009d2vgqyk9d56j",        "name": "Tags"    },    {        "id": "clef2h6x8000bd2vgj5s53dwj",        "name": "Favorite"    },    {        "id": "clef2h6xb000dd2vgouzqe9k1",        "name": "Download"    }]
+[
+  {
+    "id": "clef2h6x00007d2vgi3yknf0l",
+    "name": "Home"
+  },
+  {
+    "id": "clef2h6x50009d2vgqyk9d56j",
+    "name": "Tags"
+  },
+  {
+    "id": "clef2h6x8000bd2vgj5s53dwj",
+    "name": "Favorite"
+  },
+  {
+    "id": "clef2h6xb000dd2vgouzqe9k1",
+    "name": "Download"
+  }
+]
 
 ```
+
+### Error
+如果無法完成請求，將返回一個錯誤回應，該回應具有非2xx HTTP狀態代碼和包含描述性消息的JSON主體中的error字段。
+
+HTTP狀態代碼 | 描述
+-- | --
+500 | 內部服務器錯誤。
+
+
+
