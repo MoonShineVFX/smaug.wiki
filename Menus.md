@@ -20,7 +20,7 @@ id | string | 該菜單的唯一標識符。
 name | string | 該菜單的名稱。
 
 Example:
-```
+```josn
 [
   {
     "id": "clef2h6x00007d2vgi3yknf0l",
