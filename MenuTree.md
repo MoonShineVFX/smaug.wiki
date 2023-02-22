@@ -26,7 +26,7 @@ children | Array of Objects | 該菜單節點的子節點列表
 
 子節點的資訊與父節點相同，以此達成樹狀結構。
 
-### Error Response
+### Error
 如果查詢失敗，API 會回傳以下的 JSON 格式資料：
 
 Example:
