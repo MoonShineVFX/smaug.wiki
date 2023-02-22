@@ -1,3 +1,3 @@
 Welcome to the smaug wiki!
 
-API: https://github.com/MoonShineVFX/smaug/wiki/Smaug-API
+- [Smaug API](https://github.com/MoonShineVFX/smaug/wiki/Smaug-API)
