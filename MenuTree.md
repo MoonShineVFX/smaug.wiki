@@ -31,7 +31,7 @@ Example:
 GET http://localhost:3000/api/menuTree?id=clef2h6x00007d2vgi3yknf0l
 ```
 Response:
-```
+```javascript
 {
     "id": "clef2h6x00007d2vgi3yknf0l",
     "name": "Home",
