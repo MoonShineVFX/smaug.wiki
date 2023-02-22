@@ -1,9 +1,12 @@
+分類用 api (category)
+
+## Get Category
 取得分類清單
 
-### request
 ```
 GET http://localhost:3000/api/categories
 ```
+### request
 #### query parameters
 No request parameters are required.
 
@@ -47,4 +50,11 @@ Example:
 ]
 
 ```
+### Error
+如果無法完成請求，將返回一個錯誤回應，該回應具有非2xx HTTP狀態代碼和包含描述性消息的JSON主體中的error字段。
+
+HTTP狀態代碼 | 描述
+-- | --
+500 | 內部服務器錯誤。
+
 
