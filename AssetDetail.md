@@ -3,10 +3,12 @@
 ## Get Assets Detail (未完成)
 取得指定 id 的 3D 模型資訊
 
-### Query Parameters
+### Request
 ```
 GET /api/assets?id=mnbvcx
 ```
+
+#### Query Parameters
 
 參數名稱 | 必要性 | 資料型態 | 說明
 -- | -- | -- | --

@@ -3,10 +3,11 @@
 ## Get Assets List (未完成)
 取得指定 category ID 的 Asset 資訊
 
-### Query Parameters
+### Request
 ```
 GET /api/assets?cid=mnbvcx
 ```
+#### Query Parameters
 
 參數名稱 | 必要性 | 資料型態 | 說明
 -- | -- | -- | --

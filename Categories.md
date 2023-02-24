@@ -6,11 +6,11 @@
 ```
 GET http://localhost:3000/api/categories
 ```
-### request
+### Request
 #### query parameters
 No request parameters are required.
 
-### response
+### Response
 回傳一個包含所有分類的陣列，每個分類都包含以下欄位：
 
 欄位名稱 | 資料型態 | 說明

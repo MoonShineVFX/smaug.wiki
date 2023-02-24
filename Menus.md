@@ -20,23 +20,23 @@ id | string | 該菜單的唯一標識符。
 name | string | 該菜單的名稱。
 
 Example:
-```josn
+```javascript
 [
   {
-    "id": "clef2h6x00007d2vgi3yknf0l",
-    "name": "Home"
+    id: "clef2h6x00007d2vgi3yknf0l",
+    name: "Home"
   },
   {
-    "id": "clef2h6x50009d2vgqyk9d56j",
-    "name": "Tags"
+    id: "clef2h6x50009d2vgqyk9d56j",
+    name: "Tags"
   },
   {
-    "id": "clef2h6x8000bd2vgj5s53dwj",
-    "name": "Favorite"
+    id: "clef2h6x8000bd2vgj5s53dwj",
+    name: "Favorite"
   },
   {
-    "id": "clef2h6xb000dd2vgouzqe9k1",
-    "name": "Download"
+    id: "clef2h6xb000dd2vgouzqe9k1",
+    name: "Download"
   }
 ]
 
