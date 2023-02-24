@@ -1,11 +1,11 @@
 取的 Asset 的詳細資訊
 
-## Get Assets Detail
+## Get Assets Detail (未完成)
 取得指定 id 的 3D 模型資訊
 
 ### Query Parameters
 ```
-GET /api/assets?id=mnbvcx //(未完成)
+GET /api/assets?id=mnbvcx
 ```
 
 參數名稱 | 必要性 | 資料型態 | 說明
