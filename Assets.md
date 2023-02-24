@@ -5,7 +5,7 @@
 
 ### Query Parameters
 ```
-GET /api/assets?id=mnbvcx
+GET /api/assets?id=mnbvcx //(未完成)
 ```
 
 參數名稱 | 必要性 | 資料型態 | 說明
