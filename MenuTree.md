@@ -1,7 +1,7 @@
 取得菜單樹狀結構
 
 
-### request
+### Request
 
 ```
 GET http://localhost:3000/api/menuTree
@@ -27,7 +27,8 @@ children | Array of Objects | 該菜單節點的子節點列表
 子節點的資訊與父節點相同，以此達成樹狀結構。
 
 ### Error
-如果查詢失敗，API 會回傳以下的 JSON 格式資料：
+如果無法完成請求，將返回錯誤，HTTP 狀態碼為 4xx 或 5xx。
+
 
 Example:
 以下是一個取得 id 為 clef2h6x00007d2vgi3yknf0l 的菜單節點的範例：
