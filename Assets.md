@@ -22,16 +22,16 @@ Success
   {
     id: "as-1",
     name: "Tasty burger",
-    thumbnails: "https://ddinktqu5prvc.cloudfront.net/wjvsbay/wjvsbay_Thumb_HighPoly_thumb.jpg",
-    category: '3D assets',
+    preview: "https://ddinktqu5prvc.cloudfront.net/wjvsbay/wjvsbay_Thumb_HighPoly_thumb.jpg",
+    categoryName: '3D assets',
     updateAt: null,
     createAt: "2023-02-10"
   },
   {
     id: "as-2",
     name: "Tasty burger",
-    thumbnails: "https://ddinktqu5prvc.cloudfront.net/wjvsbay/wjvsbay_Thumb_HighPoly_thumb.jpg",
-    category: '3D assets',
+    preview: "https://ddinktqu5prvc.cloudfront.net/wjvsbay/wjvsbay_Thumb_HighPoly_thumb.jpg",
+    categoryName: '3D assets',
     updateAt: null,
     createAt: "2023-02-10"
   },
@@ -43,8 +43,8 @@ Success
 ---|---|---
 |id|字串|3D 資產的唯一識別碼|
 |name|字串|3D 資產的名稱|
-|thumbnails|字串|3D 資產的縮圖 URL|
-|category|字串|3D 資產的類別|
+|preview|字串|3D 資產的縮圖 URL|
+|categoryName|字串|3D 資產的類別|
 |updateAt|字串|3D 資產的最後更新時間，可能為 null|
 |createAt|字串|3D 資產的建立時間，以 ISO 8601 格式表示 (yyyy-MM-ddTHH:mm:ssZ)|
 
