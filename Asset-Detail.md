@@ -21,11 +21,11 @@ Success
 ```javascript
 {
     id: "cat-1",
-    thumbnails:
+    preview:
       "https://ddinktqu5prvc.cloudfront.net/wldhdhxva/wldhdhxva_Thumb_HighPoly_thumb.jpg",
     name: "Breakfast",
-    categorylist: '3D assets\sexygirl\\',
-    tages: [
+    categoryList: '3D assets\sexygirl\\',
+    tags: [
       { id: "tags-1", name: "Rog" },
       { id: "tags-2", name: "Taiwan" },
     ],
@@ -43,21 +43,21 @@ Success
         { id: "lkjhhg", name: 'asset-1 中模貼圖)', format: "IMG", fileSize: 1233456789, size: "1K" }
       ]
     ],
-    publishedAt: "2023-02-10",
-    author: "username"
+    createAt: "2023-02-10",
+    creator: "username"
 }
 ```
 |欄位名稱|資料類型|說明|
 |---|---|---|
 |id | string | 資產的唯一識別碼|
-|thumbnails | string | 資產縮圖的| URL
+|preview | string | 資產縮圖的| URL
 |name | string | 資產的名稱|
-|categorylist | string | 資產所屬的分類列表|
-|tages | array | 資產的標籤列表|
+|categoryList | string | 資產所屬的分類列表|
+|tags | array | 資產的標籤列表|
 |renders | array | 資產的渲染圖片列表|
 |downloads | array | 資產的下載列表，每個元素代表一個版本的下載|
-|publishedAt | date | 資產的發佈日期|
-|author | string | 資產的作者|
+|createAt | date | 資產的發佈日期|
+|creator | string | 資產的作者|
 
  tages、renders 和 downloads 是具有嵌套結構的複合型別。tages 是一個由多個物件所組成的陣列，每個物件包含 id 和 name 兩個欄位。renders 是一個由多個物件所組成的陣列，每個物件包含 id、name、value 和 url 四個欄位。downloads 是一個由多個版本所組成的陣列，每個版本又是一個由多個下載項目所組成的陣列，每個下載項目包含 id、name、format、diskUsage 和 size 五個欄位。
 
