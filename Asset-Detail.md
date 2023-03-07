@@ -5,7 +5,7 @@
 
 ### Request
 ```
-GET /api/assets?id=mnbvcx
+GET /api/assets/mnbvcx
 ```
 
 #### Query Parameters
