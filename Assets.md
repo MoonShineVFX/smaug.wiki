@@ -1,6 +1,6 @@
 取得 Asset 表列
 
-## Get Assets List (未完成)
+## Get Assets List
 取得指定 category ID 的 Asset 資訊
 
 ### Request
