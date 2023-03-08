@@ -1,6 +1,6 @@
 取的 Asset 的詳細資訊
 
-## Get Assets Detail (未完成)
+## Get Assets Detail
 取得指定 id 的 3D 模型資訊
 
 ### Request
