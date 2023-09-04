@@ -48,7 +48,28 @@ Success
 |updateAt|字串|3D 資產的最後更新時間，可能為 null|
 |createAt|字串|3D 資產的建立時間，以 ISO 8601 格式表示 (yyyy-MM-ddTHH:mm:ssZ)|
 
-
+```javascript
+detail
+{
+  id: "u121324_sdfg_sdg",
+  name: "asset01",
+  nav: "2D surface\\plant\tree",
+  preview_model: undefined,
+  previews:[
+    "http://media-provider/preview1.jpg",
+    "http://media-provider/preview2.jpg"
+  ],
+  downloads:{
+    models:[
+      {id:"3irjhoie", name:"tree model", link:"http://media-provider/tree_model_max.zip", format:"3dsMax", size: "123423341"},
+      {id:"3irjhoib", name:"tree model", link:"http://media-provider/tree_model_fbx.zip", format:"FBX", size: "123425341"},
+      {id:"3irjhoib", name:"tree model", link:"http://media-provider/tree_model_maya.zip", format:"Maya", size: "123423321"},
+    ],
+    textures:
+  },
+  tags:[{id:"sdsad", name:"tree"}, {id: "sqs1", name: "firut"}]
+}
+```
 ### Error
 如果無法完成請求，將返回錯誤，HTTP 狀態碼為 4xx 或 5xx。
 
