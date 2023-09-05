@@ -60,12 +60,16 @@ detail
     "http://media-provider/preview2.jpg"
   ],
   downloads:{
-    models:[
-      {id:"3irjhoie", name:"tree model", link:"http://media-provider/tree_model_max.zip", format:"3dsMax", size: "123423341"},
+    items:[
+      {id:"3irjhoie",
+       name:"tree model",
+       src:"http://media-provider/tree_model_max.zip",
+       format:"3dsMax",
+       size: "123423341", texture:{src: "http://media-provider/tree_model_max.zip", id:"asdfrewt", name:""},
       {id:"3irjhoib", name:"tree model", link:"http://media-provider/tree_model_fbx.zip", format:"FBX", size: "123425341"},
-      {id:"3irjhoib", name:"tree model", link:"http://media-provider/tree_model_maya.zip", format:"Maya", size: "123423321"},
+      {id:"3irjhoic", name:"tree model", link:"http://media-provider/tree_model_maya.zip", format:"Maya", size: "123423321"},
     ],
-    textures:
+    ]
   },
   tags:[{id:"sdsad", name:"tree"}, {id: "sqs1", name: "firut"}]
 }
