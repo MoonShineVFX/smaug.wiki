@@ -54,6 +54,7 @@ Success
 ```
 GET /api/assets?id=mnbvcx
 ```
+### Response
 ```javascript
 {
   id: "u121324_sdfg_sdg",
