@@ -48,8 +48,13 @@ Success
 |updateAt|字串|3D 資產的最後更新時間，可能為 null|
 |createAt|字串|3D 資產的建立時間，以 ISO 8601 格式表示 (yyyy-MM-ddTHH:mm:ssZ)|
 
+## detail
+取得詳細資訊
+### Request
+```
+GET /api/assets?id=mnbvcx
+```
 ```javascript
-detail
 {
   id: "u121324_sdfg_sdg",
   name: "asset01",
